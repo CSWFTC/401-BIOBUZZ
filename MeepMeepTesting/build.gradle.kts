@@ -8,10 +8,9 @@ java {
 }
 
 repositories {
-    maven("https://jitpack.io")
     maven("https://maven.brott.dev/")
 }
 
 dependencies {
-    implementation("com.github.rh-robotics:MeepMeep:v1.1.0")
+    implementation("com.acmerobotics.roadrunner:MeepMeep:0.1.7")
 }
